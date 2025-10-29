@@ -1,0 +1,17 @@
+1. First install virtualenv if not install:
+pip install virtualenv
+Then create virtual env:
+virtualenv flight_venv
+If you have multiple Python versions, specify the Python path:
+virtualenv flight_venv --python=python3.11
+Then Activate the virtual environment:
+flight_venv\Scripts\activate
+
+2. Go to notebooks (data-cleaning): Read the flight_prices data from data directory and perform preliminary analysis such as
+check data types and duplicate rows then save the train, test and val datasets in data directory.
+
+3. Go to notebooks (eda): Read the train data and perform the EDA.
+
+4. Go to notebooks (feature-engineering): Read the train data and perform the feature engineering task.
+
+5. 
